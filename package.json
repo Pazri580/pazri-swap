@@ -1,0 +1,20 @@
+{
+  "name": "pazri-swap",
+  "version": "1.0.0",
+  "description": "Pazri Swap — mini exchange built with the Ammora SDK on GIWA Sepolia testnet",
+  "main": "src/main.js",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2020 --outfile=bundle.js",
+    "serve": "python3 -m http.server 8931"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@ammora-protocol/sdk": "0.4.3",
+    "viem": "^2.33.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
